@@ -33,7 +33,7 @@ Enter the folder location: C:\Users\YourName\Documents\CSV_Files
 
 ## Example
 
-Input files:
+### Input files:
 
 sales.csv
 
@@ -41,7 +41,7 @@ users.csv
 
 report.csv
 
-Output files:
+### Output files:
 
 sales.xlsx
 
